@@ -1,0 +1,24 @@
+{
+    "id": "E00F14AB",
+    "path": "~/GRPFUNCTION/R/grpfunction.R",
+    "project_path": "R/grpfunction.R",
+    "type": "r_source",
+    "hash": "0",
+    "contents": "",
+    "dirty": false,
+    "created": 1798621026591.0,
+    "source_on_save": false,
+    "relative_order": 1,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1798620943,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1798620943,
+    "read_only": false,
+    "read_only_alternatives": []
+}
