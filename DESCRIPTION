@@ -1,17 +1,21 @@
 Package: GRPFUNCTION
 Type: Package
-Title: What the Package Does (Title Case)
+Title: Grouped Data Descriptive Statistics
 Version: 0.1.0
 Authors@R: c(
-    person(
-      "Jane", "Doe",
-      email = "jane@example.com",
-      role = c("aut", "cre")
-    )
+  person(
+    "Rio", "Aristiarto",
+    email = "25928017@students.uii.ac.id",
+    role = c("aut", "cre")
+  ),
+  person(
+    "Ami Mulya", "Pratiwi",
+    email = "25928020@students.uii.ac.id",
+    role = "aut"
   )
-Description: More about what it does (maybe more than one line).
-    Continuation lines should be indented.
-License: What license is it under?
+ )
+Description: Menghitung ukuran pemusatan, letak, penyebaran, dan tabel
+    distribusi frekuensi untuk data berkelompok.
+License: MIT
 Encoding: UTF-8
-LazyData: true
 Config/roxygen2/version: 8.1.2
